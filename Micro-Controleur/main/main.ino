@@ -47,4 +47,16 @@ void loop()
    delay(2000) ;
 
    ecran->displayClear() ;
+
+   ecran->displayDirectionUp() ;
+   delay(2000) ;
+
+   ecran->displayClear() ;
+
+   ecran->displayDirectionDown();
+   delay(2000) ;
+
+   ecran->displayClear() ;
+
+   
 }

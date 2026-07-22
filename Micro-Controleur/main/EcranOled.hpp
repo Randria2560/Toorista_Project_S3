@@ -31,6 +31,8 @@ class EcranOled
           
           void displayDirectionLeft() ;
           void displayDirectionRight() ;
+          void displayDirectionUp() ;
+          void displayDirectionDown() ;
 
           void displayClear() ;
 
