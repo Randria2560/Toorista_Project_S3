@@ -18,7 +18,7 @@ Descritpion :
 #include <Adafruit_SSD1306.h>
 
 #define LARG_SCREEN 128
-#define HAUT_SCREEN 64 
+#define HAUT_SCREEN 35 
 
 class EcranOled
 {
@@ -26,13 +26,20 @@ class EcranOled
           EcranOled() ;
           ~EcranOled() ;
 
-          void displaySituation(String text) ;
+          void displaySituation(String text , byte police , byte x , byte y) ;
           void displayDirection() ;
+          
+          void displayDirectionLeft() ;
+          void displayDirectionRight() ;
+          void displayDirectionUp() ;
+          void displayDirectionDown() ;
+
+          void displayClear() ;
+
 
    private :
           Adafruit_SSD1306 *displays ;
-          int x ;
-          int y ;
+
   
 } ;
 

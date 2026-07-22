@@ -1,3 +1,12 @@
+/**
+AUTHEUR : JAOJOMA ANJARANIAINA SEDRIC
+FICHIER : RGB.hpp/RGB.cpp
+
+Descritpion : 
+     Ce fichier la gestion des Led a allume pour l'Etat critique dans le site
+
+**/
+
 #include "RGB.hpp"
 
 RGB::RGB(byte pinR , byte pinG , byte pinB)
